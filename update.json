@@ -1,7 +1,7 @@
 ﻿{
-    "version":  "0.1.1",
-    "url":  "https://github.com/ert93333-ops/gersang-magic-mouse-dist/releases/download/v0.1.1/default.exe",
-    "sha256":  "9f2a3150c1af854b5e49a4a5852d2f7b50f7298901a6b291c90e07262ade13e1",
-    "notes":  "다클라 자동 창 배정, 음식섭취 로그/자동 ON, 마패 템플릿 추가, 보안 테스트 버튼, 로그 누락 수정",
+    "version":  "0.1.2",
+    "url":  "https://github.com/ert93333-ops/gersang-magic-mouse-dist/releases/download/v0.1.2/default.exe",
+    "sha256":  "61be84f0d28025b10c91ea44460b7852eafd28355a49b2dda09b0a3825d247bf",
+    "notes":  "자동 업데이트 교체 실패 수정(한글 경로/재시도)",
     "mandatory":  false
 }
