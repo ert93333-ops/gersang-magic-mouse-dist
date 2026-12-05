@@ -1,7 +1,7 @@
 {
-  "version": "0.1.4",
-  "url": "https://github.com/ert93333-ops/gersang-magic-mouse-dist/releases/download/v0.1.4/default.exe",
-  "sha256": "78a5ede05e90ec9a4c578116a654789e1fc7ba180db3e08fedeb6ded9fd5fbc0",
-  "notes": "포커스 강제(SwitchToThisWindow), 전투게이트 최대대기(1.5s), 좁은 영역 경고, 원격로그",
+  "version": "0.1.5",
+  "url": "https://github.com/ert93333-ops/gersang-magic-mouse-dist/releases/download/v0.1.5/default.exe",
+  "sha256": "9cbd9c4bc8c628e8b5469bc3b9adcd98dc1d60dc9b81307c46186c2fc62c7905",
+  "notes": "시작시 크래시(창번호 분기) 수정, 창 개수 경고, 음식키 여러개 지원/재시도",
   "mandatory": false
 }
