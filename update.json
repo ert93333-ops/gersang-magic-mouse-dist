@@ -1,7 +1,7 @@
 {
-  "version": "0.1.11",
-  "url": "https://github.com/ert93333-ops/gersang-magic-mouse-dist/releases/download/v0.1.11/default.exe",
-  "sha256": "51fa862faffc8a3741bdff224d777595a7113bc22c824effa359e43457fab5f6",
-  "notes": "원본 템플릿 우선 2단계 스캔(1280x720 150ms->20ms), 중복 수집블록 제거",
+  "version": "0.1.12",
+  "url": "https://github.com/ert93333-ops/gersang-magic-mouse-dist/releases/download/v0.1.12/default.exe",
+  "sha256": "b703aeea7ea5eb7f5d3c65c801f0c357c16d4b899ebffedb1f7d910f83f14a38",
+  "notes": "diag logging",
   "mandatory": false
 }
