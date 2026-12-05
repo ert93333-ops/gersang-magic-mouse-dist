@@ -1,7 +1,7 @@
 {
-  "version": "0.1.8",
-  "url": "https://github.com/ert93333-ops/gersang-magic-mouse-dist/releases/download/v0.1.8/default.exe",
-  "sha256": "6005c9810e4f583a7f414f9e2a021557682fb7db0e30bb25c3edbb5c7e4d1ee7",
-  "notes": "확실한 매칭 조기종료(속도), 음식키 형식오류 안내",
+  "version": "0.1.9",
+  "url": "https://github.com/ert93333-ops/gersang-magic-mouse-dist/releases/download/v0.1.9/default.exe",
+  "sha256": "9c745dca749a651d3c69810af18359962d5c374e3332e5280be8fdec98c09c32",
+  "notes": "업데이트 캐시 문제 수정(raw CDN 대신 API), 조기종료/음식키 진단",
   "mandatory": false
 }
