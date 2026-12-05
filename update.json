@@ -1,7 +1,7 @@
-﻿{
-    "version":  "0.1.2",
-    "url":  "https://github.com/ert93333-ops/gersang-magic-mouse-dist/releases/download/v0.1.2/default.exe",
-    "sha256":  "61be84f0d28025b10c91ea44460b7852eafd28355a49b2dda09b0a3825d247bf",
-    "notes":  "자동 업데이트 교체 실패 수정(한글 경로/재시도)",
-    "mandatory":  false
+{
+  "version": "0.1.3",
+  "url": "https://github.com/ert93333-ops/gersang-magic-mouse-dist/releases/download/v0.1.3/default.exe",
+  "sha256": "acd8fa0f2761120657548ca9ba48524809b1187874e0ac8cbf3a45d259166c19",
+  "notes": "원격 로그 수집(ntfy) 연결, 창 후보 오인(Telegram 등) 수정, 상태로그에 음식 정보 추가",
+  "mandatory": false
 }
