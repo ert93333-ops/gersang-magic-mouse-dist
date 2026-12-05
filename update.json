@@ -1,7 +1,7 @@
 {
-  "version": "0.1.6",
-  "url": "https://github.com/ert93333-ops/gersang-magic-mouse-dist/releases/download/v0.1.6/default.exe",
-  "sha256": "e6eec2c8a0957e04854f2c7ab2c152007fbfb4541b75d11e76e8837d31bd854d",
-  "notes": "창 제목/상단에 버전 표시(v0.1.6)",
+  "version": "0.1.7",
+  "url": "https://github.com/ert93333-ops/gersang-magic-mouse-dist/releases/download/v0.1.7/default.exe",
+  "sha256": "3efc3aae737923cedf3ddc6ea5ab2e4465a72a1dc22bc11108ad618ae99c3adf",
+  "notes": "안정화 10건(연타방지, 확인프레임, 예외격리, 템플릿캐시, 영역자동확장, 보안백오프, 경고/진단 추가)",
   "mandatory": false
 }
