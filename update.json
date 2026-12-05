@@ -1,7 +1,7 @@
 {
-  "version": "0.1.10",
-  "url": "https://github.com/ert93333-ops/gersang-magic-mouse-dist/releases/download/v0.1.10/default.exe",
-  "sha256": "a4bcfd9dd2b77d1a2b08bacac2f64da1267f58ca912c3a8b71440e8f5c2f9943",
-  "notes": "강건성 10건(NMS 다중후보, CLAHE 밝기, 회전, 가장자리, 스케일, 여백자동크롭, 다운스케일 속도, 베지어 이동, 무반응 경고, 통계)",
+  "version": "0.1.11",
+  "url": "https://github.com/ert93333-ops/gersang-magic-mouse-dist/releases/download/v0.1.11/default.exe",
+  "sha256": "51fa862faffc8a3741bdff224d777595a7113bc22c824effa359e43457fab5f6",
+  "notes": "원본 템플릿 우선 2단계 스캔(1280x720 150ms->20ms), 중복 수집블록 제거",
   "mandatory": false
 }
