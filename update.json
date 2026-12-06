@@ -1,7 +1,7 @@
 {
-  "version": "0.1.12",
-  "url": "https://github.com/ert93333-ops/gersang-magic-mouse-dist/releases/download/v0.1.12/default.exe",
-  "sha256": "b703aeea7ea5eb7f5d3c65c801f0c357c16d4b899ebffedb1f7d910f83f14a38",
-  "notes": "diag logging",
+  "version": "0.1.13",
+  "url": "https://github.com/ert93333-ops/gersang-magic-mouse-dist/releases/download/v0.1.13/default.exe",
+  "sha256": "d706064c6055e5e9407bbb56728f74b8750b510c7f966051d1054e88d75f1dfa",
+  "notes": "startup breadcrumbs + console diag exe",
   "mandatory": false
 }
